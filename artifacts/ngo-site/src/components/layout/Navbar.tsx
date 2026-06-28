@@ -20,7 +20,7 @@ export function Navbar() {
         <div className="flex h-20 items-center justify-between">
           <div className="flex-shrink-0">
             <Link href="/" className="flex items-center gap-2">
-              <span className="font-serif text-2xl font-bold text-primary">HopeForward</span>
+              <span className="font-serif text-2xl font-bold text-primary">Ementora</span>
             </Link>
           </div>
 

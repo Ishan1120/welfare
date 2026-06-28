@@ -8,31 +8,31 @@ export function Causes() {
   const causes = [
     {
       title: "Education",
-      description: "[Placeholder] Providing access to quality learning materials, school infrastructure, and scholarships for children in underserved regions to break generational cycles.",
+      description: "Providing access to quality learning materials, school infrastructure, and scholarships for children in underserved regions to break generational cycles.",
       icon: BookOpen,
       image: "https://picsum.photos/seed/ngo-edu/800/600"
     },
     {
       title: "Healthcare",
-      description: "[Placeholder] Delivering essential medical supplies, funding mobile clinics, and supporting preventative care programs to ensure basic health rights are met.",
+      description: "Delivering essential medical supplies, funding mobile clinics, and supporting preventative care programs to ensure basic health rights are met.",
       icon: HeartPulse,
       image: "https://picsum.photos/seed/ngo-health/800/600"
     },
     {
       title: "Clean Water",
-      description: "[Placeholder] Building sustainable wells, rainwater harvesting systems, and community filtration to bring safe drinking water to rural areas.",
+      description: "Building sustainable wells, rainwater harvesting systems, and community filtration to bring safe drinking water to rural areas.",
       icon: Droplet,
       image: "https://picsum.photos/seed/ngo-water/800/600"
     },
     {
       title: "Food Security",
-      description: "[Placeholder] Establishing community gardens, agricultural training, and emergency food banks to combat malnutrition and build local resilience.",
+      description: "Establishing community gardens, agricultural training, and emergency food banks to combat malnutrition and build local resilience.",
       icon: Sprout,
       image: "https://picsum.photos/seed/ngo-food/800/600"
     },
     {
       title: "Women Empowerment",
-      description: "[Placeholder] Facilitating micro-loans, vocational training, and leadership workshops to support women as primary drivers of community economic growth.",
+      description: "Facilitating micro-loans, vocational training, and leadership workshops to support women as primary drivers of community economic growth.",
       icon: Users,
       image: "https://picsum.photos/seed/ngo-women/800/600"
     }

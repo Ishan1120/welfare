@@ -27,14 +27,13 @@ export function About() {
                 <div className="prose prose-lg max-w-none">
                   <h2 className="text-3xl font-serif text-foreground">Our Mission</h2>
                   <p className="text-muted-foreground">
-                    [Placeholder] To foster resilient communities by providing sustainable resources, education, and healthcare access to vulnerable populations. We empower individuals to break the cycle of poverty and build a foundation for long-term prosperity.
-                  </p>
+                    To foster resilient communities by providing sustainable resources, education, and healthcare access to vulnerable populations. We empower individuals to break the cycle of poverty and build a foundation for long-term prosperity.
                 </div>
                 
                 <div className="prose prose-lg max-w-none">
                   <h2 className="text-3xl font-serif text-foreground">Our Vision</h2>
                   <p className="text-muted-foreground">
-                    [Placeholder] A world where every person, regardless of their birthplace or circumstances, has the fundamental resources needed to live with dignity and the opportunity to realize their full potential.
+                    A world where every person, regardless of their birthplace or circumstances, has the fundamental resources needed to live with dignity and the opportunity to realize their full potential.
                   </p>
                 </div>
               </div>
@@ -52,10 +51,10 @@ export function About() {
               <div className="prose prose-lg max-w-none">
                 <h2 className="text-3xl font-serif text-foreground">Our Story</h2>
                 <p className="text-muted-foreground">
-                  [Placeholder] HopeForward Foundation began in 2010 when a small group of local volunteers saw a critical gap in emergency response systems. What started as a grassroots initiative to deliver clean water during a regional drought quickly evolved into a comprehensive welfare organization. 
+                  Ementora began in 2010 when a small group of local volunteers saw a critical gap in emergency response systems. What started as a grassroots initiative to deliver clean water during a regional drought quickly evolved into a comprehensive welfare organization. 
                 </p>
                 <p className="text-muted-foreground">
-                  [Placeholder] Over the last decade, we have expanded our reach, shifting from reactive relief to proactive, sustainable development. We recognized that true change requires listening to the community, not dictating to them. Today, we operate programs across four main pillars—education, healthcare, water, and food security—all while maintaining the warm, human-first approach we started with. We are not a distant corporate charity; we are your neighbors, committed to mutual uplift.
+                  Over the last decade, we have expanded our reach, shifting from reactive relief to proactive, sustainable development. We recognized that true change requires listening to the community, not dictating to them. Today, we operate programs across four main pillars—education, healthcare, water, and food security—all while maintaining the warm, human-first approach we started with. We are not a distant corporate charity; we are your neighbors, committed to mutual uplift.
                 </p>
               </div>
 

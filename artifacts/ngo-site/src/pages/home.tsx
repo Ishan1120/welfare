@@ -8,25 +8,25 @@ export function Home() {
   const causes = [
     {
       title: "Education",
-      description: "[Placeholder] Providing access to quality learning materials and safe school environments for children in underserved regions.",
+      description: "Providing access to quality learning materials and safe school environments for children in underserved regions.",
       icon: BookOpen,
       image: "https://picsum.photos/seed/ngo-edu/600/400"
     },
     {
       title: "Healthcare",
-      description: "[Placeholder] Delivering essential medical supplies and funding mobile clinics to ensure basic health rights are met.",
+      description: "Delivering essential medical supplies and funding mobile clinics to ensure basic health rights are met.",
       icon: HeartPulse,
       image: "https://picsum.photos/seed/ngo-health/600/400"
     },
     {
       title: "Clean Water",
-      description: "[Placeholder] Building sustainable wells and filtration systems to bring safe drinking water to rural communities.",
+      description: "Building sustainable wells and filtration systems to bring safe drinking water to rural communities.",
       icon: Droplet,
       image: "https://picsum.photos/seed/ngo-water/600/400"
     },
     {
       title: "Food Security",
-      description: "[Placeholder] Establishing community gardens and emergency food banks to combat malnutrition and hunger.",
+      description: "Establishing community gardens and emergency food banks to combat malnutrition and hunger.",
       icon: Sprout,
       image: "https://picsum.photos/seed/ngo-food/600/400"
     }
@@ -43,7 +43,7 @@ export function Home() {
           <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
               <span className="inline-block py-1 px-3 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6">
-                HopeForward Foundation
+                Ementora
               </span>
               <h1 className="text-5xl md:text-7xl font-serif text-foreground leading-tight mb-6">
                 Building stronger communities, one life at a time.
@@ -68,7 +68,7 @@ export function Home() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl">
             <h2 className="text-3xl md:text-4xl font-serif mb-6 text-foreground">A community that genuinely cares</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              [Placeholder] Founded on the belief that everyone deserves a foundation of dignity and hope, we work directly with local leaders to identify needs and implement lasting solutions. We aren't just an organization; we are a collective of individuals dedicated to elevating humanity through focused, empathetic action.
+              Founded on the belief that everyone deserves a foundation of dignity and hope, we work directly with local leaders to identify needs and implement lasting solutions. We aren't just an organization; we are a collective of individuals dedicated to elevating humanity through focused, empathetic action.
             </p>
             <Button asChild variant="link" className="text-primary hover:text-primary/80 text-base font-semibold group">
               <Link href="/about" className="flex items-center">

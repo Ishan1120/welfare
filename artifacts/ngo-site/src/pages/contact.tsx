@@ -68,14 +68,14 @@ export function Contact() {
                 <div>
                   <h3 className="font-serif font-semibold text-lg text-foreground mb-2">Visit Us</h3>
                   <p className="text-muted-foreground">
-                    [Placeholder] 123 Community Lane<br />
+                    123 Community Lane<br />
                     Compassion City, CC 10293
                   </p>
                 </div>
                 <div>
                   <h3 className="font-serif font-semibold text-lg text-foreground mb-2">Reach Out</h3>
                   <p className="text-muted-foreground">
-                    hello@hopeforward.org<br />
+                    hello@ementora.org<br />
                     (555) 123-4567
                   </p>
                 </div>

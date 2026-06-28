@@ -7,7 +7,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12">
           <div className="md:col-span-2">
             <Link href="/" className="inline-block mb-4">
-              <span className="font-serif text-2xl font-bold">HopeForward</span>
+              <span className="font-serif text-2xl font-bold">Ementora</span>
             </Link>
             <p className="text-background/80 max-w-sm mb-6">
               Building stronger communities, one life at a time. We believe in sustainable support and compassionate action to uplift those in need.
@@ -35,8 +35,8 @@ export function Footer() {
           <div>
             <h3 className="font-serif font-semibold text-lg mb-4 text-background">Contact Info</h3>
             <address className="not-italic text-background/80 space-y-3">
-              <p>[Placeholder] 123 Community Lane<br />Compassion City, CC 10293</p>
-              <p>Email: hello@hopeforward.org</p>
+              <p>123 Community Lane<br />Compassion City, CC 10293</p>
+              <p>Email: hello@ementora.org</p>
               <p>Phone: (555) 123-4567</p>
             </address>
           </div>
@@ -44,10 +44,10 @@ export function Footer() {
         
         <div className="border-t border-background/20 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-background/60 text-sm">
-            © {new Date().getFullYear()} HopeForward Foundation. All rights reserved.
+            © {new Date().getFullYear()} Ementora. All rights reserved.
           </p>
           <div className="text-background/60 text-sm">
-            [Placeholder] 501(c)(3) Non-Profit Organization
+            501(c)(3) Non-Profit Organization
           </div>
         </div>
       </div>
