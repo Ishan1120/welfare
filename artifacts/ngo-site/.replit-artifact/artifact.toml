@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "NGO Website"
+version = "1.0.0"
+id = "artifacts/ngo-site"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18386
+
+[services.development]
+run = "pnpm --filter @workspace/ngo-site run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ngo-site", "run", "build" ]
+publicDir = "artifacts/ngo-site/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18386"
+BASE_PATH = "/"
